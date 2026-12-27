@@ -2,9 +2,11 @@
 
 **Engleski za svaki dan, razgovor po razgovor.** Aplikacija za Mac za odrasle koji kreću od nule i žele progovoriti, a ne samo učiti riječi.
 
-### [⬇ Preuzmi Pomalo za Mac](https://github.com/PCE-Ivan/pomalo/releases/latest/download/Pomalo.zip)
+### Uskoro
 
-Besplatno, bez reklama i bez prijave. Radi na macOS 13 ili novijem, na Macovima s Appleovim i Intelovim čipom.
+Pomalo se upravo priprema za objavu, pa ga trenutačno nije moguće preuzeti. Navrati opet za koji dan.
+
+Bez reklama i bez prijave. Radit će na macOS 13 ili novijem, na Macovima s Appleovim i Intelovim čipom.
 
 ![Današnji dan u aplikaciji](slike/danas.png)
 
@@ -22,14 +24,6 @@ Besplatno, bez reklama i bez prijave. Radi na macOS 13 ili novijem, na Macovima 
 |---|---|
 | ![Lekcija](slike/lekcija.png) | ![Razgovor](slike/razgovor.png) |
 
-## Prvo otvaranje
-
-1. Raspakiraj `Pomalo.zip` dvostrukim klikom i prebaci **Pomalo** u mapu **Aplikacije**.
-2. Otvori ga. Mac će prvi put reći da ne može provjeriti tko ga je napravio, jer Pomalo nije u Appleovu programu za plaćene programere. Klikni **U redu** (ili **Gotovo**).
-3. Otvori **Postavke sustava → Privatnost i sigurnost**, spusti se do dna i uz Pomalo klikni **Svejedno otvori**. To je potrebno samo jednom.
-
-Nove verzije Pomalo pronalazi sam. Klikneš **Nadogradi**, a napredak ostaje sačuvan. Nakon nadogradnje Mac može ponovno pitati za mikrofon.
-
 ## Privatnost
 
 Napredak, ime i snimke glasa ostaju na tvom Macu. Pomalo jednom na dan provjeri na ovoj stranici ima li nove verzije i pritom ne šalje ništa o tebi. Govor se prepoznaje na Macu kad god je to moguće; na starijim Macovima to može raditi Appleov servis.
@@ -38,8 +32,8 @@ Napredak, ime i snimke glasa ostaju na tvom Macu. Pomalo jednom na dan provjeri 
 
 ## In English
 
-Pomalo is a free Mac app that teaches everyday English to Croatian speakers who start from zero: whole sentences and real conversations, one small lesson a day. The interface is in Croatian.
+Pomalo is a Mac app that teaches everyday English to Croatian speakers who start from zero: whole sentences and real conversations, one small lesson a day. The interface is in Croatian.
 
-[Download](https://github.com/PCE-Ivan/pomalo/releases/latest/download/Pomalo.zip), unzip, and move it to Applications. The app is not notarised by Apple, so the first time you have to allow it in **System Settings → Privacy & Security → Open Anyway**. Later versions install themselves with one click. This repository holds only the finished app.
+**Coming soon.** The app is being prepared for release and cannot be downloaded at the moment.
 
 The voices were generated with [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (Apache 2.0).
