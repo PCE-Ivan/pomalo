@@ -6,9 +6,13 @@
 
 **Prve dvije cjeline su besplatne.** Ostatak otvara kod. Bez reklama i bez prijave. Radi na macOS 13 ili novijem, na Macovima s Appleovim i Intelovim čipom.
 
-![Današnji dan u aplikaciji](slike/danas.png)
+**Pogledaj Pomalo u manje od 3 minute:**
+
+[![Video o Pomalu na YouTubeu: „With milk?” Samo kimneš?](slike/video.png)](https://youtu.be/k_KJJoaQgPI)
 
 ## Što dobivaš
+
+![Današnji dan u aplikaciji](slike/danas.png)
 
 - **102 kratke lekcije i 35 razgovora:** susjedi, kafić, trgovina, liječnik, posao, papiri, putovanja. Jedna nova lekcija na dan, ostalo je ponavljanje.
 - **Cijele rečenice s izgovorom hrvatskim slovima**, na primjer „hau AA ju”.
